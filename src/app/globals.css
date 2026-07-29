@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --navy-primary: #0f172a;
+    --titanium-teal: #0ea5e9;
+    --medical-green: #10b981;
+    --crisp-white: #ffffff;
+  }
+}
+
+/* Accessibility Font Size Adjustments */
+html.text-size-normal {
+  font-size: 16px;
+}
+
+html.text-size-large {
+  font-size: 18.5px;
+}
+
+html.text-size-xlarge {
+  font-size: 21px;
+}
+
+/* High Contrast Mode for Elderly / Visually Impaired */
+html.high-contrast-mode body {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+html.high-contrast-mode .bg-slate-900,
+html.high-contrast-mode .bg-slate-950,
+html.high-contrast-mode .bg-white,
+html.high-contrast-mode .bg-slate-50,
+html.high-contrast-mode .bg-slate-800 {
+  background-color: #0f0f0f !important;
+  border: 2px solid #ffff00 !important;
+  color: #ffffff !important;
+}
+
+html.high-contrast-mode text,
+html.high-contrast-mode p,
+html.high-contrast-mode h1,
+html.high-contrast-mode h2,
+html.high-contrast-mode h3,
+html.high-contrast-mode h4,
+html.high-contrast-mode span {
+  color: #ffffff !important;
+}
+
+html.high-contrast-mode .text-sky-400,
+html.high-contrast-mode .text-sky-500,
+html.high-contrast-mode .text-sky-600 {
+  color: #00ffff !important;
+}
+
+html.high-contrast-mode .text-emerald-400,
+html.high-contrast-mode .text-emerald-500 {
+  color: #00ff00 !important;
+}
+
+html.high-contrast-mode button,
+html.high-contrast-mode a.cta-btn {
+  background-color: #ffff00 !important;
+  color: #000000 !important;
+  font-weight: 800 !important;
+  border: 2px solid #ffffff !important;
+}
+
+/* Glassmorphism Overlays */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #0ea5e9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
+
+/* Glowing Animations */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(14, 165, 233, 0.8), 0 0 40px rgba(16, 185, 129, 0.4);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s infinite ease-in-out;
+}
+
+@keyframes laser-scan {
+  0% {
+    top: 0%;
+    opacity: 0.8;
+  }
+  50% {
+    top: 100%;
+    opacity: 0.3;
+  }
+  100% {
+    top: 0%;
+    opacity: 0.8;
+  }
+}
+
+.animate-laser {
+  animation: laser-scan 4s infinite linear;
+}
